@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Five Programs | Programming Fundamentals</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Five small programs, one page.</h1>
+      <p>Fill in the blanks and press the button, or hit Enter.</p>
+      <nav aria-label="Programs">
+        <a href="#add">Addition</a>
+        <a href="#pal">Palindrome</a>
+        <a href="#arm">Armstrong</a>
+        <a href="#odd">Even or odd</a>
+        <a href="#hello">Hello</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="add">
+        <h2>Addition of three numbers</h2>
+        <form>
+          <p class="line">
+            Add <input id="a" aria-label="First number" placeholder="12" />,
+            <input id="b" aria-label="Second number" placeholder="7" /> and
+            <input id="c" aria-label="Third number" placeholder="30" />.
+          </p>
+          <button>Find the sum</button>
+          <output aria-live="polite"></output>
+        </form>
+      </section>
+
+      <section id="pal">
+        <h2>Palindrome number</h2>
+        <form>
+          <p class="line">
+            Does
+            <input
+              id="p"
+              class="wide"
+              inputmode="numeric"
+              aria-label="Number to check for palindrome"
+              placeholder="1221"
+            />
+            read the same backwards?
+          </p>
+          <button>Check palindrome</button>
+          <output aria-live="polite"></output>
+        </form>
+      </section>
+
+      <section id="arm">
+        <h2>Armstrong number</h2>
+        <form>
+          <p class="line">
+            Is
+            <input
+              id="m"
+              class="wide"
+              inputmode="numeric"
+              aria-label="Number to check for Armstrong"
+              placeholder="153"
+            />
+            an Armstrong number?
+          </p>
+          <button>Check Armstrong</button>
+          <output aria-live="polite"></output>
+        </form>
+      </section>
+
+      <section id="odd">
+        <h2>Even or odd</h2>
+        <form>
+          <p class="line">
+            Is
+            <input
+              id="e"
+              class="wide"
+              aria-label="Number to check for even or odd"
+              placeholder="42"
+            />
+            even or odd?
+          </p>
+          <button>Check even or odd</button>
+          <output aria-live="polite"></output>
+        </form>
+      </section>
+
+      <section id="hello">
+        <h2>Display Hello</h2>
+        <form>
+          <p class="line">Say hi to the page.</p>
+          <button>Say Hello</button>
+          <output aria-live="polite"></output>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

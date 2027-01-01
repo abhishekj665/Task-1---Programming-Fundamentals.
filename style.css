@@ -1,0 +1,154 @@
+:root {
+  color-scheme: light;
+  --ink: #14213d;
+  --paper: #f7f9fc;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    400 1.05rem/1.5 "Bricolage Grotesque",
+    "Trebuchet MS",
+    sans-serif;
+}
+header,
+section,
+footer {
+  padding: clamp(2.5rem, 7vw, 5rem) max(1.25rem, calc((100% - 60rem) / 2));
+}
+h1 {
+  font-size: clamp(2.6rem, 9vw, 6rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  max-width: 11ch;
+}
+header p {
+  margin-top: 1.25rem;
+  max-width: 45ch;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 2rem;
+}
+nav a {
+  color: inherit;
+  font-weight: 600;
+  text-underline-offset: 0.3em;
+}
+
+#add {
+  background: #2743e3;
+  color: #fff;
+}
+#pal {
+  background: #ffc233;
+  color: #14213d;
+}
+#arm {
+  background: #14213d;
+  color: #fff;
+}
+#odd {
+  background: #c9f0dc;
+  color: #14213d;
+}
+#hello {
+  background: #ffd3dd;
+  color: #14213d;
+}
+h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.line {
+  font-size: clamp(1.6rem, 4.5vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1.8;
+}
+input {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-bottom: 4px solid currentColor;
+  width: 4.5ch;
+  max-width: 100%;
+  text-align: center;
+  border-radius: 0;
+}
+input.wide {
+  width: 8ch;
+}
+input::placeholder {
+  color: currentColor;
+  opacity: 0.4;
+}
+button {
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  margin-top: 1.5rem;
+  padding: 1rem 1.6rem;
+  border: 2px solid currentColor;
+  border-radius: 99px;
+  background: transparent;
+  color: inherit;
+}
+button:hover {
+  background: color-mix(in srgb, currentColor 15%, transparent);
+}
+:focus-visible {
+  outline: 3px dashed currentColor;
+  outline-offset: 4px;
+}
+output {
+  display: block;
+  margin-top: 1.5rem;
+  min-height: 4.5rem;
+  overflow-wrap: anywhere;
+}
+output strong {
+  display: block;
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+output.error strong {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+footer {
+  font-size: 0.95rem;
+}
+@media (max-width: 480px) {
+  button {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #eef2ff;
+    --paper: #0d1528;
+  }
+}
